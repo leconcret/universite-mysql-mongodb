@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ajouter un étudiant</title>
+    <style>
+        /* Style global */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Conteneur du formulaire */
+        .form-container {
+            background-color: #fff;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            width: 400px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* Styles des champs */
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        input[type="date"],
+        select {
+            width: 100%;
+            padding: 8px 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"] {
+            margin-top: 20px;
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+
+        /* Message succès / erreur */
+        .message {
+            text-align: center;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        .success {
+            color: green;
+        }
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Formulaire d'inscription étudiant</h2>
+    <form action="ajouter_etudiant.php" method="post">
+        <label for="NumCarte">NumCarte :</label>
+        <input type="text" name="NumCarte" id="NumCarte" required>
+
+        <label for="Nom">Nom :</label>
+        <input type="text" name="Nom" id="Nom">
+
+        <label for="Prenoms">Prénoms :</label>
+        <input type="text" name="Prenoms" id="Prenoms">
+
+        <label for="Email">Email :</label>
+        <input type="email" name="Email" id="Email">
+
+        <label for="Tel">Téléphone :</label>
+        <input type="text" name="Tel" id="Tel">
+
+        <label for="AnneeEntre">Année d'entrée :</label>
+        <input type="number" name="AnneeEntre" id="AnneeEntre">
+
+        <label for="DateNaissance">Date de naissance :</label>
+        <input type="date" name="DateNaissance" id="DateNaissance">
+
+        <label for="Filiere">Filière :</label>
+        <select name="Filiere" id="Filiere">
+            <option value="BDGL">BDGL</option>
+            <option value="SI">SI</option>
+            <option value="RSI">RSI</option>
+        </select>
+
+        <input type="submit" value="Ajouter">
+    </form>
+</div>
+
+</body>
+</html>

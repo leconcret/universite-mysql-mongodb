@@ -1,0 +1,181 @@
+
+/* =========================
+   DASHBOARD UNIVERSITE CSS
+   ========================= */
+
+/* Fond général de la page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #9da8b3, #73818b);
+    margin: 0;
+    padding: 0;
+    color: #2d3436;
+}
+
+/* Conteneur principal centré */
+.container {
+    width: 95%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+/* Carte formulaire centrée */
+.form-card {
+    background: #ffffff;
+    padding: 30px 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+/* Titre */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0984e3;
+}
+
+/* Labels */
+form label {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 4px;
+    display: block;
+}
+
+/* Champs de saisie */
+form input,
+form select {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 2px solid #dfe6e9;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+/* Effet survol */
+form input:hover,
+form select:hover {
+    border-color: #74b9ff;
+}
+
+/* Effet focus */
+form input:focus,
+form select:focus {
+    border-color: #0984e3;
+    box-shadow: 0 0 8px rgba(9,132,227,0.3);
+    outline: none;
+}
+
+/* Bouton */
+form button {
+    background: linear-gradient(135deg, #00b894, #00cec9);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    width: 200px;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+form button:hover {
+    background: linear-gradient(135deg, #00cec9, #0984e3);
+    transform: translateY(-2px);
+}
+
+/* Compteur */
+.counter {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+/* Carte tableau */
+.table-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Conteneur tableau */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Tableau */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Entête */
+th {
+    background: #89b1cf;
+    color: white;
+    padding: 12px;
+    font-size: 14px;
+}
+
+/* Cellules */
+td {
+    padding: 10px;
+    border-bottom: 1px solid #dfe6e9;
+    font-size: 14px;
+}
+
+/* Lignes alternées */
+tr:nth-child(even) {
+    background-color: #f1f7ff;
+}
+
+/* Survol ligne */
+tr:hover {
+    background-color: #dfe6ff;
+}
+
+/* Messages */
+.message {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+
+    .form-card,
+    .table-card {
+        padding: 20px;
+    }
+
+    form input,
+    form select {
+        max-width: 100%;
+    }
+
+}
